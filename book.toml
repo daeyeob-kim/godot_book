@@ -1,0 +1,12 @@
+[book]
+authors = ["daeyeobi"]
+language = "ko"
+multilingual = false
+src = "."
+title = "웹 개발자를 위한 Godot 4 2D 게임 개발"
+
+[output.html]
+git-repository-url = "https://github.com/daeyeobi/godot_book"
+edit-url-template = "https://github.com/daeyeobi/godot_book/edit/main/{path}"
+
+[preprocessor.links]
